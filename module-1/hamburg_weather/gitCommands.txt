@@ -1,0 +1,30 @@
+git execute @advanced-data-engineering-snowflake/hamburg_weather/pipeline/data/load_tasty_bytes.sql -D "env='STAGING'" --database,--dbname=COURSE_REPO --schema, schemaname=PUBLIC
+
+command to add default connection
+snow connection add --connection-name="advanced_data_engineering_snowflake"  --account, --accountname="TFQKDNX-ABB92665" --user, --username="jmegha27" --password="Snowflake@2011m" --warehouse = "COMPUTE_WH" --role, --rolename="ACCOUNTADMIN"
+
+snow connection add \
+  --connection-name default_wif \
+  --default \
+  --account myorg-myaccount \
+  --user my_service_user \
+  --authenticator WORKLOAD_IDENTITY \
+  --workload-identity-provider AWS
+
+
++-----------------------------------------------------------+
+| key             | value                                   |
+|-----------------+-----------------------------------------|
+| Connection name | advanced_data_engineering_snowflake     |
+| Status          | OK                                      |
+| Host            | TFQKDNX-ABB92665.snowflakecomputing.com |
+| Account         | TFQKDNX-ABB92665                        |
+| User            | jmegha27                                |
+| Role            | ACCOUNTADMIN                            |
+| Database        | COURSE_REPO                             |
+| Warehouse       | COMPUTE_WH                              |
++-----------------------------------------------------------+
+PS C:\Megha\snowflake\advanced-data-engineering-snowflake\module-1> 
+
+TFQKDNX-ABB92665.snowflakecomputing.com
+TFQKDNX-ABB92665.snowflake.com
